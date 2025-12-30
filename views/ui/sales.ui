@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SalesView</class>
+ <widget class="QMainWindow" name="SalesView">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Gestion des ventes</string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout">
+
+    <!-- Sélection client -->
+    <item>
+     <widget class="QComboBox" name="combo_client"/>
+    </item>
+
+    <!-- Sélection produit -->
+    <item>
+     <widget class="QComboBox" name="combo_product"/>
+    </item>
+
+    <!-- Quantité -->
+    <item>
+     <widget class="QSpinBox" name="spin_quantite">
+      <property name="minimum">
+       <number>1</number>
+      </property>
+      <property name="maximum">
+       <number>1000</number>
+      </property>
+     </widget>
+    </item>
+
+    <!-- Bouton vente -->
+    <item>
+     <widget class="QPushButton" name="btn_add_sale">
+      <property name="text">
+       <string>Enregistrer la vente</string>
+      </property>
+     </widget>
+    </item>
+
+    <!-- Tableau ventes -->
+    <item>
+     <widget class="QTableWidget" name="table_sales">
+      <column>
+       <property name="text">
+        <string>Facture</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Client</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Vendeur</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Total</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Statut</string>
+       </property>
+      </column>
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
